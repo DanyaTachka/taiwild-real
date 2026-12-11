@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <style type="text/tailwindcss">
+        @theme {
+            --color-accent: #EC5B0D;
+            --color-bg: #101828;
+            --color-bg-dark: #030712;
+            --color-text-gray: #99A1AF;
+        }
+
+        @layer components {
+            .myBtn {
+                @apply px-8 py-4 rounded-4xl border bg-bg-dark border-text-gray;
+            }
+        }
+    </style>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+</head>
+
+<body class="bg-bg-dark text-white">
+    <header class="border-b">
+        <div class="container mx-auto px-4">
+            <div class="flex justify-between items-center py-4">
+                <h2
+                    class="text-white text-2xl font-bold animate__animated animate__fadeInRightBig animate__infinite animate_slow 2.5s">
+                    Stride</h2>
+                <nav class="flex gap-8">
+                    <a class="text-text-gray font-bold text-base" href="#">Shop</a>
+                    <a class="text-text-gray font-bold text-base" href="#">Categories</a>
+                    <a class="text-text-gray font-bold text-base" href="#">New Arrivals</a>
+                    <a class="text-text-gray font-bold text-base" href="#">Sale</a>
+                    <a class="text-text-gray font-bold text-base" href="#">About</a>
+                </nav>
+                <button class="hover:bg-text-gray/50 p-2 rounded-sm" type="button" aria-label="Search">🔍</button>
+            </div>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="container mx-auto px-4">
+            <div class="flex flex-col lg:flex-row">
+                <div class="w-full lg:w-1/2">
+                    <span class="p-2 bg-accent/25 text-accent font-bold inline-block rounded-3xl">New Collection
+                        2032</span>
+                    <h1 class="text-6xl font-bold ">Step Into <span class="text-accent">Your Best</span></h1>
+                    <p class="text-text-gray">Premium footwear for every step of your journey. From athletic performance
+                        to everyday comfort.
+                    </p>
+                    <div class="flex gap-4">
+                        <button class="myBtn bg-accent border-accent shadow-md hover:shadow-lg" type="button">Shop
+                            Now</button>
+                        <button class="myBtn">Browse Categories</button>
+                    </div>
+                </div>
+                <div class="w-full lg:w-1/2">
+                    <div class="w-100 lg:w-50"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        AOS.init();
+    </script>
+</body>
+
+</html>
